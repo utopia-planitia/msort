@@ -3,7 +3,7 @@ module github.com/utopia-planitia/msort
 go 1.21
 
 require (
-	github.com/andreyvit/diff v0.8.0
+	github.com/andreyvit/diff v0.8.1
 	github.com/urfave/cli/v2 v2.27.7
 	gopkg.in/yaml.v3 v3.0.1
 )

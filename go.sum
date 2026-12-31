@@ -1,5 +1,5 @@
-github.com/andreyvit/diff v0.8.0 h1:ON3MbuCu8XcWE+NknPqf9r168/w28mG02K293yaF9M0=
-github.com/andreyvit/diff v0.8.0/go.mod h1:tfrBEx4xjguDAiLlItfvELCDkTfY6ToDXRa0k/YVv7o=
+github.com/andreyvit/diff v0.8.1 h1:AdzYa4Oo7JZ4uJcaBTv/+ruVd5QYr/wFE0Z+nxkCf9M=
+github.com/andreyvit/diff v0.8.1/go.mod h1:tfrBEx4xjguDAiLlItfvELCDkTfY6ToDXRa0k/YVv7o=
 github.com/cpuguy83/go-md2man/v2 v2.0.7 h1:zbFlGlXEAKlwXpmvle3d8Oe3YnkKIK4xSRTd3sHPnBo=
 github.com/cpuguy83/go-md2man/v2 v2.0.7/go.mod h1:oOW0eioCTA6cOiMLiUPZOpcVxMig6NIQQ7OS05n1F4g=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
